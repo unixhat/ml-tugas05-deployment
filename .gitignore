@@ -1,0 +1,12 @@
+# Student data is never committed (minors). Only the synthetic demo files are created at run time.
+*.csv
+*.zip
+*.joblib
+*.pt
+*.npy
+output/
+kode_*/
+results/
+__pycache__/
+.ipynb_checkpoints/
+executed.ipynb
